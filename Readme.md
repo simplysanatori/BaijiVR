@@ -1,11 +1,11 @@
-# Baiji VR
+# Baiji VR Plus
 
 GameCube and Wii games in VR, running standalone on the Valve Steam Frame (PC VR to come).
 From the developer of Azahar VR. See also [Azahar VR](https://github.com/simplysanatori/AzaharVR) for 3DS, DS and GBA games.
 
 It is my unofficial fork of [Baiji](https://github.com/thejerf/baijiSteamVR) by thejerf, the Steam Frame version of iChris4's [dolphinXR](https://github.com/iChris4/dolphinXR/), which is based on [Dolphin](https://dolphin-emu.org/).
 
-![Baiji VR](docs/images/cover.jpg)
+![Baiji VR Plus](docs/images/cover.jpg)
 
 ## Features
 
@@ -92,9 +92,9 @@ Off by default: **Dynamic Resolution**, **Pin Emulation Threads**, **Performance
 
 ## Install
 
-- [Frametanium](https://github.com/Cogential/frametanium): add `simplysanatori/BaijiVR`.
+- [Frametanium](https://github.com/Cogential/frametanium): add `simplysanatori/BaijiVRPlus`.
 - [FrameDrop](https://framedropvr.com): [Install with FrameDrop](https://framedropvr.com/install?manifest=https%3A%2F%2Fgithub.com%2Fsimplysanatori%2FBaijiVR%2Freleases%2Flatest%2Fdownload%2Fbaijivr.framedrop.json).
-- By hand: download `baijivr-<version>-linux-arm64.tar.gz` from [Releases](https://github.com/simplysanatori/BaijiVR/releases). In Konsole on the Frame:
+- By hand: download `baijivr-<version>-linux-arm64.tar.gz` from [Releases](https://github.com/simplysanatori/BaijiVRPlus/releases). In Konsole on the Frame:
 
   ```sh
   mkdir -p ~/Downloads/baijivr
@@ -149,7 +149,7 @@ More: [docs/USER_GUIDE.md](docs/USER_GUIDE.md#troubleshooting).
 ## Reporting a problem
 
 - **Send Report**: choose **Help** > **Report a Problem** in the window, write what happened and press **Send Report**.
-- **Save Report**: in the window, or **Settings** > **General** > **Report a Problem** in the VR menu. A zip is saved in Downloads. Attach it to an [issue](https://github.com/simplysanatori/BaijiVR/issues).
+- **Save Report**: in the window, or **Settings** > **General** > **Report a Problem** in the VR menu. A zip is saved in Downloads. Attach it to an [issue](https://github.com/simplysanatori/BaijiVRPlus/issues).
 - After a crash, the next start offers a report.
 
 **See What's Sent** shows everything in a report. Nothing is sent unless you press **Send Report**.
