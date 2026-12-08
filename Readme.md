@@ -1,3 +1,11 @@
+## This is a development fork
+
+This repo is used to send fixes and improvements upstream to [Baiji](https://github.com/thejerf/baijiSteamVR) and [DolphinVR Redux](https://github.com/iChris4/dolphinXR). The code here matches upstream, apart from the branches behind my own pull requests.
+
+My own Steam Frame (PC VR, Quest, XR Elite) project, with releases, is [Boto VR](https://github.com/simplysanatori/BotoVR).
+
+---
+
 # Baiji - Steam Frame-specific fork of DolphinXR, a fork of Dolphin
 
 Baiji is a fork of
